@@ -1,0 +1,12 @@
+# Ignore local ROS 2 build artifacts
+build/
+install/
+log/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore OS-specific hidden files
+.DS_Store
+.vscode/
